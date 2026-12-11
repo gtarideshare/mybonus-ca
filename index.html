@@ -47,156 +47,193 @@
 <meta name="twitter:card" content="summary">
 <meta name="robots" content="index, follow">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","name":"MyBonus.ca — 加拿大人慳錢","description":"Every referral code and bonus our Canadian family actually uses, with verified amounts and honest fine print.","inLanguage":"en","url":"https://mybonus.ca/"}
+{"@context":"https://schema.org","@type":"WebSite","name":"MyBonus.ca","description":"Every referral bonus our Canadian family actually uses — banking, cash back, phone plans and driver apps — with verified amounts and the fine print that decides whether the bonus pays.","inLanguage":"en","url":"https://mybonus.ca/"}
 </script>
 <style>
 :root{--navy:#0b2545;--teal:#0e7c7b;--coral:#ff6b4a;--bg:#f6f8fb;--card:#fff;--text:#1c2733;--muted:#5a6b7c;--green:#118a4c}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
-header{background:var(--navy);color:#fff;padding:14px 20px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
-.brand{font-weight:800;font-size:1.15rem}.brand a{color:#fff;text-decoration:none}
-.langpick-wrap{display:flex;align-items:center;gap:6px}
+body{font-family:-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+header{background:var(--navy);color:#fff;padding:12px 18px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.brand{font-weight:800;font-size:1.2rem}.brand a{color:#fff;text-decoration:none}
 .langpick{background:#12325e;color:#fff;border:1px solid #3d5a80;border-radius:8px;padding:7px 10px;font-size:.95rem}
-.hero{background:linear-gradient(135deg,var(--navy),var(--green));color:#fff;padding:56px 20px 48px;text-align:center}
-.hero h1{font-size:2rem;max-width:860px;margin:0 auto 14px}
-.hero p{max-width:740px;margin:0 auto 22px;color:#e6f4ec}
-.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.btn{display:inline-block;padding:13px 22px;border-radius:10px;font-weight:700;text-decoration:none;color:#fff;background:var(--coral)}
-.btn.ghost{background:transparent;border:2px solid #fff}
+.hero{background:linear-gradient(135deg,var(--navy),var(--green));color:#fff;padding:44px 20px 36px;text-align:center}
+.hero h1{font-size:2.1rem;max-width:860px;margin:0 auto 12px;line-height:1.25}
+.hero p{max-width:720px;margin:0 auto 20px;color:#e6f4ec}
+.btn{display:inline-block;padding:12px 20px;border-radius:10px;font-weight:700;text-decoration:none;color:#fff;background:var(--coral);border:0;cursor:pointer;font-size:1rem}
 .btn:hover{opacity:.9}
-.wrap{max-width:960px;margin:0 auto;padding:28px 20px}
-section{background:var(--card);border-radius:14px;padding:26px;margin-bottom:22px;box-shadow:0 1px 4px rgba(11,37,69,.07)}
-h2{color:var(--navy);margin-bottom:12px;font-size:1.4rem}
-h3{color:var(--teal);margin:16px 0 6px}
-ul,ol{margin-left:22px}li{margin-bottom:6px}
-.warn{background:#fff4ec;border:1px solid var(--coral);border-radius:10px;padding:14px 16px;margin:18px 0}
-.good{background:#eefaf2;border:1px solid var(--green);border-radius:10px;padding:14px 16px;margin:18px 0}
-.small{color:var(--muted);font-size:.9rem}
-table{width:100%;border-collapse:collapse;margin:14px 0}
-th,td{padding:10px 12px;border-bottom:1px solid #e2e9f2;text-align:left;vertical-align:top}
-th{background:var(--navy);color:#fff}
-.codebox{background:#0b2545;color:#fff;border-radius:10px;padding:16px;text-align:center;margin:16px 0;word-break:break-all}
-footer{background:var(--navy);color:#cfe3ff;padding:26px 20px;text-align:center;font-size:.92rem}
+.wrap{max-width:1080px;margin:0 auto;padding:24px 16px}
+h2{color:var(--navy);font-size:1.45rem;margin:26px 0 14px}
+.topstrip{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.topcard{background:linear-gradient(135deg,#fff7f2,#fff);border:2px solid var(--coral);border-radius:14px;padding:16px;text-decoration:none;color:var(--text);display:block}
+.topcard .amt{font-size:1.7rem;font-weight:800;color:var(--coral)}
+.topcard .brandname{font-weight:700;color:var(--navy)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 16px}
+.fbtn{padding:9px 16px;border-radius:999px;border:2px solid var(--teal);background:#fff;color:var(--teal);font-weight:700;cursor:pointer;font-size:.95rem}
+.fbtn.active{background:var(--teal);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.card{background:var(--card);border-radius:14px;padding:20px;box-shadow:0 1px 4px rgba(11,37,69,.08);display:flex;flex-direction:column;gap:8px}
+.card .brandname{font-weight:800;color:var(--navy);font-size:1.1rem}
+.card .amt{font-size:1.9rem;font-weight:800;color:var(--green);line-height:1.15}
+.card .cond{color:var(--muted);flex:1}
+.codebox{background:var(--navy);color:#fff;border-radius:10px;padding:10px;text-align:center;word-break:break-all}
+.codebox .code{font-size:1.25rem;font-weight:800;letter-spacing:2px}
+.codebox .lbl{font-size:.82rem;color:#cfe3ff}
+.card .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:4px}
+.card .btn{padding:11px 16px;font-size:.95rem}
+.guidelink{align-self:center;color:var(--teal);font-weight:700;text-decoration:none}
+.guidelink:hover{text-decoration:underline}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.step{background:var(--card);border-radius:14px;padding:20px;box-shadow:0 1px 4px rgba(11,37,69,.08)}
+.step .num{font-size:1.6rem;font-weight:800;color:var(--coral)}
+.step h3{color:var(--navy);margin:6px 0}
+.fine{color:var(--muted);font-size:.9rem;margin-top:22px}
+footer{background:var(--navy);color:#cfe3ff;padding:26px 20px;text-align:center;font-size:.92rem;margin-top:30px}
 footer a{color:#fff}
-@media(max-width:560px){.hero h1{font-size:1.55rem}th,td{padding:8px;font-size:.9rem}}
+footer p{margin-bottom:10px}
+@media(max-width:560px){.hero h1{font-size:1.6rem}.grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <header>
-<div class="brand"><a href="./">💸 MyBonus.ca — 加拿大人慳錢</a></div>
-<label class="langpick-wrap"><span aria-hidden="true">🌐</span><select class="langpick" aria-label="Language" onchange="if(this.value)location.href=this.value"><option value="./" selected>English</option><option value="am/">አማርኛ</option><option value="ar/">العربية</option><option value="bn/">বাংলা</option><option value="de/">Deutsch</option><option value="el/">Ελληνικά</option><option value="es/">Español</option><option value="fa/">فارسی</option><option value="fr/">Français</option><option value="gu/">ગુજરાતી</option><option value="he/">עברית</option><option value="hi/">हिन्दी</option><option value="id/">Bahasa Indonesia</option><option value="it/">Italiano</option><option value="ja/">日本語</option><option value="ko/">한국어</option><option value="nl/">Nederlands</option><option value="pa/">ਪੰਜਾਬੀ</option><option value="pl/">Polski</option><option value="pt/">Português</option><option value="ro/">Română</option><option value="ru/">Русский</option><option value="ta/">தமிழ்</option><option value="th/">ไทย</option><option value="tl/">Tagalog</option><option value="tr/">Türkçe</option><option value="uk/">Українська</option><option value="ur/">اردو</option><option value="vi/">Tiếng Việt</option><option value="zh-hans/">简体中文</option><option value="zh-hant/">繁體中文</option></select></label>
+<div class="brand"><a href="./">💸 MyBonus.ca</a></div>
+<label><span aria-hidden="true">🌐</span> <select class="langpick" aria-label="Language" onchange="if(this.value)location.href=this.value"><option value="./" selected>English</option><option value="am/">አማርኛ</option><option value="ar/">العربية</option><option value="bn/">বাংলা</option><option value="de/">Deutsch</option><option value="el/">Ελληνικά</option><option value="es/">Español</option><option value="fa/">فارسی</option><option value="fr/">Français</option><option value="gu/">ગુજરાતી</option><option value="he/">עברית</option><option value="hi/">हिन्दी</option><option value="id/">Bahasa Indonesia</option><option value="it/">Italiano</option><option value="ja/">日本語</option><option value="ko/">한국어</option><option value="nl/">Nederlands</option><option value="pa/">ਪੰਜਾਬੀ</option><option value="pl/">Polski</option><option value="pt/">Português</option><option value="ro/">Română</option><option value="ru/">Русский</option><option value="ta/">தமிழ்</option><option value="th/">ไทย</option><option value="tl/">Tagalog</option><option value="tr/">Türkçe</option><option value="uk/">Українська</option><option value="ur/">اردو</option><option value="vi/">Tiếng Việt</option><option value="zh-hans/">简体中文</option><option value="zh-hant/">繁體中文</option></select></label>
 </header>
-
 <div class="hero">
-<h1>Every Referral Bonus Our Family Actually Uses — One Page</h1>
-<p>We're a family in Canada, and these are the referral offers we use ourselves: investing, cash back, phone plans, and the driver apps. Every amount below was checked against the provider's official terms on 2026-12-08 — including the fine print that decides whether the bonus actually pays.</p>
-<div class="cta">
-<a class="btn" href="#offers">See all offers ↓</a>
+<h1>Canada&#x27;s Sign-Up Bonuses &amp; Deals</h1>
+<p>Every referral bonus our Canadian family actually uses — banking, cash back, phone plans and driver apps — with verified amounts and the fine print that decides whether the bonus pays.</p>
+<a class="btn" href="#bonuses">See all bonuses ↓</a>
 </div>
-</div>
-
 <div class="wrap">
-<section>
-<h2>📢 Disclosure</h2>
-<p>The codes and links on this page are <strong>my own referral codes and links</strong>. If you sign up through them and complete the qualifying steps, the provider pays me a referral bonus at no extra cost to you — prices and rates are the same with or without them. Each offer below links to a full guide with the steps and the traps. Providers can change or end these offers at any time, so confirm the live terms before you sign up.</p>
-</section>
-
-<section id="offers">
-<h2>💳 Wealthsimple — $25 bonus for you</h2>
-<p>Open a no-fee Wealthsimple account through my link and fund <strong>$100 or more from your bank within 30 days</strong> — you get a <strong>CA$25 bonus</strong>, paid into your Wealthsimple Chequing account.</p>
-<div class="codebox"><div>My referral code:</div><div style="font-size:1.3rem;letter-spacing:2px">8ATQFR</div></div>
-<div class="cta" style="justify-content:flex-start">
-<a class="btn" href="https://www.wealthsimple.com/invite/8ATQFR" rel="sponsored nofollow noopener" target="_blank">Open Wealthsimple With My Link</a>
-<a class="btn" style="background:var(--teal)" href="wealthsimple/">Read the full guide →</a>
+<h2>⭐ Top bonuses right now</h2>
+<div class="topstrip">
+<a class="topcard" href="#card-uber"><div class="amt">$300 bonus</div><div class="brandname">🚗 Uber</div><div>New Uber drivers in Canada: complete your first 10 passenger trips within 28 days.</div></a>
+<a class="topcard" href="#card-simplii-financial"><div class="amt">$50 bonus</div><div class="brandname">🏦 Simplii Financial</div><div>Open an eligible account, deposit $100+ within 6 months and keep $100 for 30 days.</div></a>
+<a class="topcard" href="#card-tangerine"><div class="amt">$50 bonus</div><div class="brandname">🍊 Tangerine</div><div>Enter the Orange Key when you sign up, deposit $250+ within 60 days and keep $250 for 60 days.</div></a>
+<a class="topcard" href="#card-eq-bank"><div class="amt">$50 bonus</div><div class="brandname">🏦 EQ Bank</div><div>Open a Personal Account and deposit $100+ within 30 days of activation.</div></a>
 </div>
-</section>
+<h2 id="bonuses">🎁 All bonuses</h2>
+<div class="filters"><button class="fbtn active" data-filter="all">All</button><button class="fbtn" data-filter="banking">Banking &amp; Finance</button><button class="fbtn" data-filter="cashback">Deals &amp; Cashback</button><button class="fbtn" data-filter="driving">Driving</button><button class="fbtn" data-filter="telecom">Telecom</button></div>
+<div class="grid">
+<article class="card" id="card-uber" data-cat="driving">
+<div class="brandname">🚗 Uber</div>
+<div class="amt">$300 bonus</div>
+<p class="cond">New Uber drivers in Canada: complete your first 10 passenger trips within 28 days.</p>
+<div class="codebox"><div class="lbl">Use this code</div><div class="code">arbfk9d</div></div>
+<div class="actions"><a class="btn" href="https://drivers.uber.com/i/arbfk9d" rel="sponsored nofollow noopener" target="_blank">Get this bonus →</a><a class="guidelink" href="https://gtarideshare.github.io/">Driver signup guide →</a></div>
+</article>
+<article class="card" id="card-simplii-financial" data-cat="banking">
+<div class="brandname">🏦 Simplii Financial</div>
+<div class="amt">$50 bonus</div>
+<p class="cond">Open an eligible account, deposit $100+ within 6 months and keep $100 for 30 days.</p>
 
-<section>
-<h2>🛒 Rakuten Canada — $30 bonus for you</h2>
-<p>Join Rakuten free through my link and make <strong>$30 or more in qualifying purchases within 90 days</strong> — you get a <strong>CA$30 bonus</strong> on top of the regular cash back, paid on Rakuten's quarterly schedule.</p>
-<div class="cta" style="justify-content:flex-start">
-<a class="btn" href="https://www.rakuten.ca/referrer?referrerid=sjGehONXnP0%3D&src=Link" rel="sponsored nofollow noopener" target="_blank">Join Rakuten Canada Free</a>
-<a class="btn" style="background:var(--teal)" href="rakuten/">Read the full guide →</a>
+<div class="actions"><a class="btn" href="https://blue.mbsy.co/7hDdhP" rel="sponsored nofollow noopener" target="_blank">Get this bonus →</a><a class="guidelink" href="banks/">Compare bank bonuses →</a></div>
+</article>
+<article class="card" id="card-tangerine" data-cat="banking">
+<div class="brandname">🍊 Tangerine</div>
+<div class="amt">$50 bonus</div>
+<p class="cond">Enter the Orange Key when you sign up, deposit $250+ within 60 days and keep $250 for 60 days.</p>
+<div class="codebox"><div class="lbl">Use this code</div><div class="code">83221529S1</div></div>
+<div class="actions"><a class="guidelink" href="banks/">Compare bank bonuses →</a></div>
+</article>
+<article class="card" id="card-eq-bank" data-cat="banking">
+<div class="brandname">🏦 EQ Bank</div>
+<div class="amt">$50 bonus</div>
+<p class="cond">Open a Personal Account and deposit $100+ within 30 days of activation.</p>
+
+<div class="actions"><a class="btn" href="https://join.eqbank.ca?code=HIN+LUNG9730" rel="sponsored nofollow noopener" target="_blank">Get this bonus →</a><a class="guidelink" href="banks/">Compare bank bonuses →</a></div>
+</article>
+<article class="card" id="card-wealthsimple" data-cat="banking">
+<div class="brandname">💳 Wealthsimple</div>
+<div class="amt">$25 bonus</div>
+<p class="cond">Open a no-fee account and fund $100+ from your bank within 30 days.</p>
+<div class="codebox"><div class="lbl">Use this code</div><div class="code">8ATQFR</div></div>
+<div class="actions"><a class="btn" href="https://www.wealthsimple.com/invite/8ATQFR" rel="sponsored nofollow noopener" target="_blank">Get this bonus →</a><a class="guidelink" href="wealthsimple/">Read the guide →</a></div>
+</article>
+<article class="card" id="card-koho" data-cat="banking">
+<div class="brandname">💳 KOHO</div>
+<div class="amt">3 months free</div>
+<p class="cond">Everything plan free for 3 months: verify your account and spend $20+ within 30 days. Renews at regular price unless you cancel or downgrade.</p>
+<div class="codebox"><div class="lbl">Use this code</div><div class="code">ORTFDMC1DC</div></div>
+<div class="actions"><a class="btn" href="https://referral.koho.ca/mzba1lx2" rel="sponsored nofollow noopener" target="_blank">Get this bonus →</a><a class="guidelink" href="banks/">Compare bank bonuses →</a></div>
+</article>
+<article class="card" id="card-neo-financial" data-cat="banking">
+<div class="brandname">💳 Neo Financial</div>
+<div class="amt">$25 in points</div>
+<p class="cond">Get approved for a Neo credit card within 90 days (credit check applies; approval not guaranteed).</p>
+
+<div class="actions"><a class="btn" href="https://neo.cc/refer/H6Q8G7J4&amp;utm_source=referral&amp;utm_channel=customer" rel="sponsored nofollow noopener" target="_blank">Get this bonus →</a><a class="guidelink" href="banks/">Compare bank bonuses →</a></div>
+</article>
+<article class="card" id="card-wise" data-cat="banking">
+<div class="brandname">🌍 Wise</div>
+<div class="amt">Fee-free transfer</div>
+<p class="cond">First international transfer with no Wise fee, up to CA$800.</p>
+
+<div class="actions"><a class="btn" href="https://wise.com/invite/ilpc/hinlungt" rel="sponsored nofollow noopener" target="_blank">Get this bonus →</a><a class="guidelink" href="banks/">Compare bank bonuses →</a></div>
+</article>
+<article class="card" id="card-rakuten-canada" data-cat="cashback">
+<div class="brandname">🛒 Rakuten Canada</div>
+<div class="amt">$30 bonus</div>
+<p class="cond">Join free and make $30+ in qualifying purchases within 90 days, on top of regular cash back.</p>
+
+<div class="actions"><a class="btn" href="https://www.rakuten.ca/referrer?referrerid=sjGehONXnP0%3D&amp;src=Link" rel="sponsored nofollow noopener" target="_blank">Get this bonus →</a><a class="guidelink" href="rakuten/">Read the guide →</a></div>
+</article>
+<article class="card" id="card-great-canadian-rebates" data-cat="cashback">
+<div class="brandname">🍁 Great Canadian Rebates</div>
+<div class="amt">Cash back + $50</div>
+<p class="cond">Cash back at 900+ merchants. New Haventree Bank customers: open an Everyday Growth Account, fund $50+, get a $50 cash back rebate.</p>
+
+<div class="actions"><a class="btn" href="https://www.greatcanadianrebates.ca/register/344422/" rel="sponsored nofollow noopener" target="_blank">Get this bonus →</a><a class="guidelink" href="topcashback/">Compare cash back sites →</a></div>
+</article>
+<article class="card" id="card-topcashback" data-cat="cashback">
+<div class="brandname">💰 TopCashback</div>
+<div class="amt">Cash back</div>
+<p class="cond">Cash back at 7,000+ stores, no minimum payout. No new-member welcome bonus right now.</p>
+
+<div class="actions"><a class="btn" href="https://www.topcashback.com/ref/paylung/?source=App-iOS-TAFPage" rel="sponsored nofollow noopener" target="_blank">Get this bonus →</a><a class="guidelink" href="topcashback/">Read the guide →</a></div>
+</article>
+<article class="card" id="card-lyft" data-cat="driving">
+<div class="brandname">🚗 Lyft</div>
+<div class="amt">Driver bonus</div>
+<p class="cond">New Lyft drivers: sign up with this code — current bonus and trip requirements are shown in the Lyft app.</p>
+<div class="codebox"><div class="lbl">Use this code</div><div class="code">HINLUNG09852</div></div>
+<div class="actions"><a class="guidelink" href="https://gtarideshare.github.io/">Driver signup guide →</a></div>
+</article>
+<article class="card" id="card-hopp" data-cat="driving">
+<div class="brandname">🚗 Hopp</div>
+<div class="amt">Driver bonus</div>
+<p class="cond">New Hopp drivers in the GTA: sign up with this code — current bonus terms are shown in the Hopp app.</p>
+<div class="codebox"><div class="lbl">Use this code</div><div class="code">HINT1</div></div>
+<div class="actions"><a class="btn" href="https://gethopp.com/driver/?refid=HINT1" rel="sponsored nofollow noopener" target="_blank">Get this bonus →</a><a class="guidelink" href="https://gtarideshare.github.io/">Driver signup guide →</a></div>
+</article>
+<article class="card" id="card-public-mobile" data-cat="telecom">
+<div class="brandname">📱 Public Mobile</div>
+<div class="amt">$10 credit</div>
+<p class="cond">Enter the code at activation for a one-time $10 credit. Plans on the Telus network from $30/month.</p>
+<div class="codebox"><div class="lbl">Use this code</div><div class="code">8VYXJW</div></div>
+<div class="actions"><a class="guidelink" href="https://gtarideshare.github.io/phone-plan.html">Plans &amp; full guide →</a></div>
+</article>
 </div>
-</section>
-
-<section>
-<h2>💰 TopCashback — cash back on shopping you'd do anyway</h2>
-<p>Click through TopCashback before shopping at 7,000+ stores and get a percentage back — no minimum payout. Joining through my link costs you nothing and doesn't change your cash back rates. There is currently no new-member welcome bonus — check TopCashback's site for current offers.</p>
-<div class="cta" style="justify-content:flex-start">
-<a class="btn" href="https://www.topcashback.com/ref/paylung/?source=App-iOS-TAFPage" rel="sponsored nofollow noopener" target="_blank">Join TopCashback Free</a>
-<a class="btn" style="background:var(--teal)" href="topcashback/">Read the full guide →</a>
+<h2>✅ How it works</h2>
+<div class="how">
+<div class="step"><div class="num">1</div><h3>Pick an offer</h3><p>Choose a bonus for a service you were going to use anyway.</p></div>
+<div class="step"><div class="num">2</div><h3>Sign up via the link or code</h3><p>Use the link or enter the code when you register — it usually can&#x27;t be added later.</p></div>
+<div class="step"><div class="num">3</div><h3>Meet the condition, get the bonus</h3><p>Complete the qualifying step (a deposit, a purchase, your first trips) and the provider pays your bonus.</p></div>
 </div>
-</section>
-
-<section>
-<h2>🍁 Great Canadian Rebates — cash back at 900+ Canadian merchants</h2>
-<p>Join Great Canadian Rebates free through my link and click through before shopping at <strong>900+ merchants</strong> to earn cash back rebates on purchases you'd make anyway. Right now new Haventree Bank customers can also get a <strong>$50 cash back rebate</strong> through Great Canadian Rebates: open an Everyday Growth Account and fund it with at least $50. Rates and offers change, so check the live rebate before you buy or apply.</p>
-<div class="cta" style="justify-content:flex-start">
-<a class="btn" href="https://www.greatcanadianrebates.ca/register/344422/" rel="sponsored nofollow noopener" target="_blank">Join Great Canadian Rebates Free</a>
-<a class="btn" style="background:var(--teal)" href="topcashback/">Compare cash back sites →</a>
+<p class="fine">Amounts checked against each provider&#x27;s official terms in December 2026. Providers can change or end offers at any time — confirm the live terms before you sign up. A bonus is only worth it on money you were going to spend or save anyway.</p>
+<p class="fine">Disclosure: the codes and links on this page are my own referral codes and links. If you sign up through them and complete the qualifying steps, the provider may pay me a referral bonus at no extra cost to you. Prices and rates are the same with or without them.</p>
 </div>
-</section>
-
-<section>
-<h2>📱 Public Mobile — $10 credit with my code</h2>
-<p>New Public Mobile customers who enter my referral code at activation get a <strong>one-time $10 credit</strong>; plans run on the Telus network from $30/month.</p>
-<div class="codebox"><div>My referral code:</div><div style="font-size:1.3rem;letter-spacing:2px">8VYXJW</div></div>
-<div class="cta" style="justify-content:flex-start">
-<a class="btn" style="background:var(--teal)" href="https://gtarideshare.github.io/phone-plan.html">See plans &amp; the full guide →</a>
-</div>
-</section>
-
-<section>
-<h2>🚗 Uber driver referral (Canada) — $300</h2>
-<p>Thinking of driving? New Uber drivers who sign up with my code and <strong>complete their first 10 passenger trips within 28 days</strong> you earn a <strong>$300</strong> bonus. The full signup guide covers requirements, the Toronto PTC licence and vehicle inspection.</p>
-<div class="codebox"><div>My Uber referral code:</div><div style="font-size:1.3rem;letter-spacing:2px">arbfk9d</div></div>
-<div class="cta" style="justify-content:flex-start">
-<a class="btn" style="background:var(--teal)" href="https://gtarideshare.github.io/">Read the driver signup guide →</a>
-</div>
-</section>
-
-<section>
-<h2>🚗 Lyft driver referral — code HINLUNG09852</h2>
-<p>New Lyft drivers can sign up with my referral code; the current bonus amount and trip requirements are shown in the Lyft app when you register.</p>
-<div class="codebox"><div>My Lyft referral code:</div><div style="font-size:1.3rem;letter-spacing:2px">HINLUNG09852</div></div>
-<div class="cta" style="justify-content:flex-start">
-<a class="btn" style="background:var(--teal)" href="https://gtarideshare.github.io/">Read the driver signup guide →</a>
-</div>
-</section>
-
-<section>
-<h2>🚗 Hopp driver referral (GTA) — code HINT1</h2>
-<p>Driving in the GTA? New Hopp drivers can use my referral code at signup; the current bonus terms are shown in the Hopp app.</p>
-<div class="codebox"><div>My Hopp referral code:</div><div style="font-size:1.3rem;letter-spacing:2px">HINT1</div></div>
-<div class="cta" style="justify-content:flex-start">
-<a class="btn" style="background:var(--teal)" href="https://gtarideshare.github.io/">Read the driver signup guide →</a>
-</div>
-</section>
-
-<section>
-<h2>🏦 No-fee bank bonuses</h2>
-<p><strong>Simplii Financial</strong> is live: new customers get <strong>$50</strong> — open an eligible account through <a href="https://blue.mbsy.co/7hDdhP">my referral link</a>, deposit $100+ within 6 months and keep $100 in the account for 30 days. <strong>Tangerine</strong> is live too: new customers get <strong>$50</strong> — enter Orange Key <strong>83221529S1</strong> when you sign up (it can't be added later), open your first eligible account, deposit $250+ within 60 days and keep $250 for 60 consecutive days. <strong>EQ Bank</strong> is live too: new customers get <strong>$50</strong> — open a Personal Account through <a href="https://join.eqbank.ca?code=HIN+LUNG9730">my referral link</a> and deposit $100+ within 30 days of activation. <strong>KOHO</strong> is live too: new customers get <strong>3 months of the Everything plan free</strong> — sign up with code <strong>ORTFDMC1DC</strong> or through <a href="https://referral.koho.ca/mzba1lx2">my referral link</a>, verify your account and make a purchase of $20+ within 30 days. After the free period, the plan renews at the regular price unless you cancel or downgrade. <strong>Neo Financial</strong> is live too: new customers get <strong>$25 in Neo Rewards points</strong> — sign up through <a href="https://neo.cc/refer/H6Q8G7J4&utm_source=referral&utm_channel=customer">my referral link</a>, apply within 90 days and get approved for a Neo credit card (approval involves a credit check and is not guaranteed). <strong>Wise</strong> is live too: new customers get <strong>a fee-free first transfer up to CA$800</strong> — sign up through <a href="https://wise.com/invite/ilpc/hinlungt">my referral link</a> before your first international transfer. The verified comparison of all six is already live:</p>
-<div class="cta" style="justify-content:flex-start">
-<a class="btn" style="background:var(--teal)" href="banks/">Compare Simplii · Tangerine · EQ Bank · KOHO · Neo · Wise →</a>
-</div>
-</section>
-
-<section>
-<h2>✅ How this site works</h2>
-<ul>
-<li><strong>Only offers we use ourselves.</strong> If a code is on this page, our family has an account there.</li>
-<li><strong>Amounts are checked, not copied.</strong> Every figure was verified against the provider's official terms on 2026-12-08, and each guide says when it was checked.</li>
-<li><strong>The rule that matters:</strong> a bonus is only worth it on money you were going to spend or save anyway. Never open an account or buy something just to chase a referral.</li>
-</ul>
-</section>
-</div>
-
 <footer>
 <p>© 2026 MyBonus.ca — an independent guide for Canadians.</p>
 <p><a href="./">English</a> · <a href="am/">አማርኛ</a> · <a href="ar/">العربية</a> · <a href="bn/">বাংলা</a> · <a href="de/">Deutsch</a> · <a href="el/">Ελληνικά</a> · <a href="es/">Español</a> · <a href="fa/">فارسی</a> · <a href="fr/">Français</a> · <a href="gu/">ગુજરાતી</a> · <a href="he/">עברית</a> · <a href="hi/">हिन्दी</a> · <a href="id/">Bahasa Indonesia</a> · <a href="it/">Italiano</a> · <a href="ja/">日本語</a> · <a href="ko/">한국어</a> · <a href="nl/">Nederlands</a> · <a href="pa/">ਪੰਜਾਬੀ</a> · <a href="pl/">Polski</a> · <a href="pt/">Português</a> · <a href="ro/">Română</a> · <a href="ru/">Русский</a> · <a href="ta/">தமிழ்</a> · <a href="th/">ไทย</a> · <a href="tl/">Tagalog</a> · <a href="tr/">Türkçe</a> · <a href="uk/">Українська</a> · <a href="ur/">اردو</a> · <a href="vi/">Tiếng Việt</a> · <a href="zh-hans/">简体中文</a> · <a href="zh-hant/">繁體中文</a></p>
-<p style="max-width:880px;margin:12px auto 0">Disclosure: some links on this site are referral or affiliate links. If you sign up through them, I may earn a referral bonus at no extra cost to you. All offers are governed by each provider's official terms — please confirm the current terms on the provider's own website before you sign up.</p>
-<!--cross-links--><nav aria-label="Our other sites" style="margin-top:14px"><p style="margin:0 0 6px"><strong>Our other sites</strong></p><p style="margin:0"><a href="https://gtarideshare.github.io/">GTA Rideshare Drivers — driver signup guide</a> · <a href="https://gtarideshare.github.io/superpatch/">Super Patch Markham</a> · <a href="https://gta-private-car-tours.pages.dev/">GTA Private Car Tours — private car tours from Toronto</a> · <a href="https://gtarideshare.github.io/phone-plan.html">Cheap phone plan guide</a> · <a href="https://www.youtube.com/@SleepDriftASMRsounds">SleepDrift ASMR — sleep sounds on YouTube</a></p></nav><!--/cross-links-->
+<!--cross-links--><nav aria-label="Our other sites"><p><strong>Our other sites</strong></p><p><a href="https://gtarideshare.github.io/">GTA Rideshare Drivers — driver signup guide</a> · <a href="https://gtarideshare.github.io/superpatch/">Super Patch Markham</a> · <a href="https://gta-private-car-tours.pages.dev/">GTA Private Car Tours — private car tours from Toronto</a> · <a href="https://gtarideshare.github.io/phone-plan.html">Cheap phone plan guide</a> · <a href="https://www.youtube.com/@SleepDriftASMRsounds">SleepDrift ASMR — sleep sounds on YouTube</a></p></nav><!--/cross-links-->
 </footer>
+<script>
+document.querySelectorAll('.fbtn').forEach(function(b){b.addEventListener('click',function(){
+document.querySelectorAll('.fbtn').forEach(function(x){x.classList.remove('active')});
+b.classList.add('active');
+var f=b.getAttribute('data-filter');
+document.querySelectorAll('.card').forEach(function(c){c.style.display=(f==='all'||c.getAttribute('data-cat')===f)?'':'none'});
+})});
+</script>
 </body>
 </html>
