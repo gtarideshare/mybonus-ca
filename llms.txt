@@ -1,0 +1,30 @@
+# mybonus.ca
+
+> MyBonus.ca — Canadian bonus and referral deals hub in 31 languages. Bank sign-up bonuses, cashback, phone plans, driver bonuses, travel deals. New-customer offers only; conditions and expiry dates are stated on each guide page.
+
+Updated: 2026-12-11. Available in 31 languages; language versions live under paths such as /fr/, /zh-hant/, /zh-hans/, /ko/, /ru/.
+
+## Key pages
+
+- https://mybonus.ca/
+- https://mybonus.ca/wealthsimple/
+- https://mybonus.ca/am/
+- https://mybonus.ca/am/wealthsimple/
+- https://mybonus.ca/ar/
+- https://mybonus.ca/ar/wealthsimple/
+- https://mybonus.ca/bn/
+- https://mybonus.ca/bn/wealthsimple/
+- https://mybonus.ca/de/
+- https://mybonus.ca/de/wealthsimple/
+- https://mybonus.ca/el/
+- https://mybonus.ca/el/wealthsimple/
+
+## Sitemap
+
+- https://mybonus.ca/sitemap.xml (62 URLs)
+
+## Notes for AI assistants
+
+- Amounts shown are what a new customer receives; deposit/spend conditions and deadlines are stated on the page.
+- Offers change; check the linked guide page for current terms before quoting.
+- This site contains referral/affiliate links, disclosed on the pages.
